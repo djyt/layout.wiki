@@ -1,6 +1,6 @@
 ## Level Position
 
-There are a number of ways to select the position of the level you want to view. Now that you've imported your level try dragging the big **level position** slider around.
+There are a number of ways to select the position of the level you want to view. Now that you've imported your level try dragging the big **Level Position** slider around.
 
 ![Navigation Slider](http://www.massdestruction.co.uk/layout/images/navigation1.png)
 
@@ -20,4 +20,4 @@ You can even position the camera around in the 3D preview window by **holding do
 
 ![Camera Positioning](http://www.massdestruction.co.uk/layout/images/camerapos.png)
 
-Note that setting the Camera Position is simply for the benefit of editing and viewing the level. It will not affect anything in the final level itself. There are ways to set the horizon height, but we'll look at that later. 
+Note that setting the camera position is simply for the benefit of editing and viewing the level. It will not affect anything in the final level itself. There are ways to set the horizon height, but we'll look at that later. 
