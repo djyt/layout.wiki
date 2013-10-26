@@ -6,7 +6,7 @@ There are a number of ways to select the position of the level you want to view.
 
 You'll see two things happening as you drag. The top 3D preview window updates to show you what the level looks like at that point. The bottom 2D window updates to denote the position of the road you're currently viewing.
 
-You can also select a position in the level by **right clicking** on a point in the road in the lower 2D preview. Try dragging this window around with the **left mouse button** and then right click to view that position.
+You can also select a position in the level by **right clicking** on a point in the road in the lower 2D preview. Try dragging this window around with the **left mouse button** and then **right click** whilst over the road to select a position. 
 
 ![Navigation Slider](http://www.massdestruction.co.uk/layout/images/navigation2.png)
 
