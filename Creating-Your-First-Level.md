@@ -2,6 +2,8 @@ Let's start by creating the simplest possible level.
 
 Select **New Project** from the File menu or press **Ctrl+N**. 
 
+### Create the Road Path
+
 We'll start by creating a level that is entirely straight to check everything is working.
 
 ![Insert Point](http://www.massdestruction.co.uk/layout/images/insertpoint.png)
@@ -15,3 +17,13 @@ Now let's keep inserting more straight sections by pressing the button a few mor
 ![Level Length](http://www.massdestruction.co.uk/layout/images/levellength.png)
 
 The **Level Length** indicator shows how close we are to reaching that length. Keep pressing the insert button until we reach 100% and the insert buttons become greyed out. 
+
+### Saving & Export
+
+The crucial thing to understand about LayOut is that it has no undo whatsoever. Whilst I'm not aware of any bugs at launch, it is still likely to be buggy and unstable. Save multiple copies of your work as often as possible!
+
+LayOut saves projects to an XML format. Now would be a good time to press **Ctrl+S** or click the save icon. 
+
+To play the level in CannonBall (and in forthcoming versions on the original arcade hardware) we must export the level. Choose the File -> Export -> Export & Run option.
+
+![Export And Run](http://www.massdestruction.co.uk/layout/images/exportandrun.png)
