@@ -14,9 +14,9 @@ The blue line shows the current position. The arrow point serves as a reminder o
 
 If you **mouse over** the 3D preview window, you can use the **mouse wheel** to scroll backwards and forwards through a level. 
 
-## Camera Position
+## 3D View
 
-You can even position the camera around in the 3D preview window by **holding down the left mouse button** and dragging. You can reset the camera position using the **Reset** buttons on the right hand side.
+You can position the camera around in the 3D preview window by **holding down the left mouse button** and dragging. You can reset the camera position using the **Reset** buttons on the right hand side.
 
 ![Camera Positioning](http://www.massdestruction.co.uk/layout/images/camerapos.png)
 
