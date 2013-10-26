@@ -16,7 +16,7 @@ From the menu choose **File**-> **Import**-> **OutRun Level**.
 
 ![Import Dialog](http://www.massdestruction.co.uk/layout/images/importdialog.png)
 
-Select a level of your choice and the level will be imported into the editor ready for use.
+For now try importing Coconut Beach. Other levels may look strange if you import them, but we'll discuss that later. 
 
 ![Main Window](http://www.massdestruction.co.uk/layout/images/layoutmainwindow.png)
 
