@@ -31,3 +31,5 @@ To play the level in CannonBall (and in forthcoming versions on the original arc
 If you've configured CannonBall correctly, CannonBall should start with the rather boring level you've just created. 
 
 ![CannonBall Preview](http://www.massdestruction.co.uk/layout/images/cannonball1.png)
+
+At this point, you may wish to edit your CannonBall **config.xml** file so that CannonBall bypasses its frontend menu. Change the setting in **<menu>** to **<enabled>0</enabled>** to disable the menu. 
