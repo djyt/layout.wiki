@@ -24,6 +24,10 @@ The crucial thing to understand about LayOut is that it has no undo whatsoever. 
 
 LayOut saves projects to an XML format. Now would be a good time to press **Ctrl+S** or click the save icon. 
 
-To play the level in CannonBall (and in forthcoming versions on the original arcade hardware) we must export the level. Choose the File -> Export -> Export & Run option.
+To play the level in CannonBall (and in forthcoming versions on the original arcade hardware) we must export the level. Choose the **File -> Export -> Export & Run** option.
 
 ![Export And Run](http://www.massdestruction.co.uk/layout/images/exportandrun.png)
+
+If you've configured CannonBall correctly, CannonBall should start with the rather boring level you've just created. 
+
+![CannonBall Preview](http://www.massdestruction.co.uk/layout/images/cannonball1.png)
