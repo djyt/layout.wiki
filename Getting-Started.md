@@ -16,7 +16,7 @@ From the menu choose **File**-> **Import**-> **OutRun Level**.
 
 ![Import Dialog](http://www.massdestruction.co.uk/layout/images/importdialog.png)
 
-For now try importing Coconut Beach. Other levels may look strange if you import them, but we'll discuss that later. 
+For now try importing Coconut Beach. Other levels may look strange if you import them, but we'll resolve that problem later. 
 
 ![Main Window](http://www.massdestruction.co.uk/layout/images/layoutmainwindow.png)
 
