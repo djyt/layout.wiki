@@ -31,3 +31,8 @@ You can adjust the zoom level of the 2D road view in a number of ways:
 * Use the +/- keys on the numerical keypad
 
 ![Road Zoom](http://www.massdestruction.co.uk/layout/images/roadzoom.png)
+
+### Summary
+
+You should now have a good understanding of how to navigate through a level.  
+Simply right click in the 2D view to select a position and then use the mouse wheel in the 3D view to fine tune that selection. 
