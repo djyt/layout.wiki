@@ -1,0 +1,17 @@
+## Level Position
+
+There are a number of ways to select the position of the level you want to view. Now that you've imported your level try dragging the big **level position** slider around.
+
+![Navigation Slider](http://www.massdestruction.co.uk/layout/images/navigation1.png)
+
+You'll see two things happening as you drag. The top 3D preview window updates to show you what the level looks like at that point. The bottom 2D window updates to denote the position of the road you're currently viewing.
+
+You can also select a position in the level by **right clicking** on a point in the road in the lower 2D preview. Try dragging this window around with the **left mouse button** and then right click to view that position.
+
+![Navigation Slider](http://www.massdestruction.co.uk/layout/images/navigation2.png)
+
+The blue line shows the current position. The arrow point serves as a reminder of which way the camera is facing.
+
+If you **mouse over** the 3D preview window, you can use the **mouse wheel** to scroll backwards and forwards through a level. 
+
+You can even position the camera around in the 3D preview window by **holding down the left mouse button** and dragging. You can reset the camera position using the **Reset** buttons on the right hand side. 
