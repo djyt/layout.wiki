@@ -1,5 +1,3 @@
-## Getting Started
-
 You will need:
 * OutRun Revision B Roms
 * [CannonBall](github.com/djyt/cannonball) - To play the tracks
