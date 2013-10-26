@@ -1,4 +1,4 @@
-## Level Position
+### Level Position
 
 There are a number of ways to select the position of the level you want to view. Now that you've imported your level try dragging the big **Level Position** slider around.
 
@@ -14,7 +14,7 @@ The blue line shows the current position. The arrow point serves as a reminder o
 
 If you **mouse over** the 3D preview window, you can use the **mouse wheel** to scroll backwards and forwards through a level. 
 
-## 3D View
+### 3D View
 
 You can position the camera around in the 3D preview window by **holding down the left mouse button** and dragging. You can reset the camera position using the **Reset** buttons on the right hand side.
 
@@ -22,7 +22,7 @@ You can position the camera around in the 3D preview window by **holding down th
 
 Note that setting the camera position is simply for the benefit of editing and viewing the level. It will not affect anything in the final level itself. There are ways to set the horizon height, but we'll look at that later. 
 
-## 2D View
+### 2D View
 
 You can adjust the zoom level of the 2D road view in a number of ways:
 
