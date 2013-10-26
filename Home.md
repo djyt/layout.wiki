@@ -13,6 +13,13 @@ Next install and run LayOut. When LayOut first runs you will need to specify the
 
 You can use the same rom directory as CannonBall. If the roms work fine in CannonBall you can guarantee they will work with LayOut too. 
 
-To check everything is setup and working, let's try importing a level from the original game into the editor. From the menu choose **File **-> **Import **-> **OutRun Level**.
+To check everything is setup and working, let's try importing a level from the original game into the editor.  
+From the menu choose **File**-> **Import**-> **OutRun Level**.
 
 ![Import Dialog](http://www.massdestruction.co.uk/layout/images/importdialog.png)
+
+Select a level of your choice and the level will be imported into the editor ready for use.
+
+![Main Window](http://www.massdestruction.co.uk/layout/images/layoutmainwindow.png)
+
+In the screenshot above, I've imported Coconut Beach, the first stage of the game. In the next section we'll look at the basics of the user interface. 
