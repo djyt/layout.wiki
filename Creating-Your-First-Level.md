@@ -9,7 +9,7 @@ Press one of the Insert Point buttons on the right hand side. You've just added 
 
 ![Straight Section](http://www.massdestruction.co.uk/layout/images/straight.png)
 
-Now let's keep inserting more straight sections by pressing the button a few more times. All levels in OutRun are a fixed length, which is hard coded in the game engine. Therefore, for a complete level must keep inserting road sections until we've reached that length.
+Now let's keep inserting more straight sections by pressing the button a few more times. All levels in OutRun are a fixed length, which is hard coded in the game engine. Therefore, to create a complete level we must keep inserting road sections until we've reached that length.
 
 ![Level Length](http://www.massdestruction.co.uk/layout/images/levellength.png)
 
