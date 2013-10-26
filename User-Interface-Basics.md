@@ -21,3 +21,13 @@ You can even position the camera around in the 3D preview window by **holding do
 ![Camera Positioning](http://www.massdestruction.co.uk/layout/images/camerapos.png)
 
 Note that setting the camera position is simply for the benefit of editing and viewing the level. It will not affect anything in the final level itself. There are ways to set the horizon height, but we'll look at that later. 
+
+## 2D View
+
+You can adjust the zoom level of the 2D road view in a number of ways:
+
+* Hold Ctrl and use the mouse wheel
+* Use the zoom options in the **View** menu
+* Use the +/- keys on the numerical keypad
+
+![Road Zoom](http://www.massdestruction.co.uk/layout/images/roadzoom.png)
