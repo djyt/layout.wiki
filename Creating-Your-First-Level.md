@@ -32,4 +32,5 @@ If you've configured CannonBall correctly, CannonBall should start with the rath
 
 ![CannonBall Preview](http://www.massdestruction.co.uk/layout/images/cannonball1.png)
 
-At this point, you may wish to edit your CannonBall **config.xml** file so that CannonBall bypasses its frontend menu. Change the setting in `<menu>` to `<enabled>0</enabled>` to disable the menu. 
+At this point, you may wish to edit CannonBall's **config.xml** file so that CannonBall bypasses its frontend menu.  
+Change the setting in `<menu>` to `<enabled>0</enabled>` to disable the menu. 
