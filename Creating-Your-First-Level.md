@@ -1,4 +1,5 @@
-Now it's time to create a very simple level of your own.  
+Let's start by creating the simplest possible level.
+
 Select **New Project** from the File menu or press **Ctrl+N**. 
 
 We'll start by creating a level that is entirely straight to check everything is working.
