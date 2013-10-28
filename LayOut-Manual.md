@@ -1,13 +1,13 @@
 ![Logo](http://www.massdestruction.co.uk/layout/images/layoutlogo.png)
 
-[[1. Getting Started|1.-Getting-Started]]
-[[2. User Interface Basics|2. User Interface Basics]]
-[[3. Creating Your First Level|3. Creating Your First Level]]
-[[4. Road Direction & Width|4. Road Direction & Width]]
-[[5. Scenery (The Basics)|5. Scenery (The Basics)]]
-[[6. Scenery (Advanced)|6. Scenery (Advanced)]]
-[[7. Road Height|7. Road Height]]
-[[8. Palettes|8. Palettes]]
+[[1. Getting Started|1.-Getting-Started]]  
+[[2. User Interface Basics|2. User Interface Basics]]  
+[[3. Creating Your First Level|3. Creating Your First Level]]  
+[[4. Road Direction & Width|4. Road Direction & Width]]  
+[[5. Scenery (The Basics)|5. Scenery (The Basics)]]  
+[[6. Scenery (Advanced)|6. Scenery (Advanced)]]  
+[[7. Road Height|7. Road Height]]  
+[[8. Palettes|8. Palettes]]  
 
 ***
 Copyright (c) 2013 Chris White.
