@@ -3,7 +3,7 @@
 ![Screen2](http://massdestruction.co.uk/layout/screens/screenshot2.png)
 ## LayOut: A Track Editor for OutRun 
 
-Features:
+**Features:**
 * Track Editing: Create your own OutRun tracks from scratch
 * Import: Edit original OutRun tracks and supporting data
 * Scenery Pattern Editor
