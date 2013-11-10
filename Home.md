@@ -15,7 +15,8 @@
 **Downloads:**
 * Coming soon!
 
-Be sure to read the [[Manual|LayOut Manual]] to get started.
+**Getting Started:**
+* Be sure to read the [[Manual|LayOut Manual]] to get started.
 
 ***
 
