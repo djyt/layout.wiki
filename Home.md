@@ -12,6 +12,11 @@
 * Realtime Preview
 * Export and play tracks using [CannonBall](https://github.com/djyt/cannonball/wiki).
 
+**Downloads:**
+* Coming soon!
+
+Be sure to read the [[Manual|LayOut Manual]] to get started.
+
 ***
 
 | [Blog] (http://reassembler.blogspot.com) |
