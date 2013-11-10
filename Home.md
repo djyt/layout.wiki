@@ -11,6 +11,7 @@
 * Road, Sky & Ground Palette editing
 * Realtime Preview
 * Export and play tracks using [CannonBall](https://github.com/djyt/cannonball/wiki).
+* Export to original arcade ROMs coming soon. 
 
 **Downloads:**
 * Coming soon!
