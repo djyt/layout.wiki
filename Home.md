@@ -6,9 +6,9 @@
 **Features:**
 * Track Editing: Create your own OutRun tracks from scratch
 * Import: Edit original OutRun tracks and supporting data
-* Scenery Pattern Editor
-* Height Pattern Editor
-* Road, Sky & Ground Palette Editing
+* Scenery Pattern editor
+* Height Pattern editor
+* Road, Sky & Ground Palette editing
 * Realtime Preview
 * Export and play tracks using [CannonBall](https://github.com/djyt/cannonball/wiki).
 
