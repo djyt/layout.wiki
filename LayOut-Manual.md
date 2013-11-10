@@ -1,5 +1,6 @@
 ![Logo](http://www.massdestruction.co.uk/layout/images/layoutlogo.png)
 
+**Main Chapters**  
 [[1. Getting Started|1.-Getting-Started]]  
 [[2. User Interface Basics|2. User Interface Basics]]  
 [[3. Creating Your First Level|3. Creating Your First Level]]  
@@ -9,6 +10,8 @@
 [[7. Road Height|7. Road Height]]  
 [[8. Palettes|8. Palettes]]  
 [[9. Creating A Multi Level Project]]  
+
+**Other Information**  
 [[LayOut FAQ]]  
 
 ***
