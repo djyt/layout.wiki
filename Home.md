@@ -1,6 +1,5 @@
 ***
 ![Screen1](http://massdestruction.co.uk/layout/screens/screenshot1.png)
-
 # LayOut: A Track Editor for OutRun 
 
 ***
