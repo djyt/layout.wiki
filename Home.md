@@ -10,7 +10,7 @@
 * Height Pattern Editor
 * Road, Sky & Ground Palette Editing
 * Realtime Preview
-* Export to CannonBall
+* Export and play tracks using CannonBall.
 
 ***
 
