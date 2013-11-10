@@ -7,8 +7,8 @@
 [[5. Scenery (The Basics)|5. Scenery (The Basics)]]  
 [[6. Scenery (Advanced)|6. Scenery (Advanced)]]  
 [[7. Road Height|7. Road Height]]  
-[[8. Palettes|8. Palettes]]
-[[9. Creating A Multi Level Project]]
+[[8. Palettes|8. Palettes]]  
+[[9. Creating A Multi Level Project]]  
 
 ***
 Copyright (c) 2013 Chris White.
