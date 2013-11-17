@@ -14,7 +14,10 @@
 * Export to original arcade ROMs coming soon. 
 
 **Downloads:**
-* Coming soon!
+
+The latest version is 0.1 (17th November 2013)
+* [Windows](https://dl.dropboxusercontent.com/u/75757626/LayOut/LayOut-v01-win32.zip)
+* Source Code and ports coming soon
 
 **Getting Started:**
 * Be sure to read the [[Manual|LayOut Manual]] to get started.
