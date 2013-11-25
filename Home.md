@@ -15,8 +15,9 @@
 
 **Downloads:**
 
-The latest version is 0.1 (17th November 2013)
-* [Windows](https://dl.dropboxusercontent.com/u/75757626/LayOut/LayOut-v01-win32.zip)
+The latest version is 0.11 (26th November 2013)
+* [Windows Complete Package](https://dl.dropboxusercontent.com/u/75757626/LayOut/LayOut-win32.zip)
+* [Windows Upgrade Only](https://dl.dropboxusercontent.com/u/75757626/LayOut/LayOut-v011-win32.zip)
 * Source Code and ports coming soon
 
 **Getting Started:**
