@@ -18,7 +18,7 @@
 The latest version is 0.11 (26th November 2013)
 * [Windows Complete Package](https://dl.dropboxusercontent.com/u/75757626/LayOut/LayOut-win32.zip)
 * [Windows Upgrade Only](https://dl.dropboxusercontent.com/u/75757626/LayOut/LayOut-v011-win32.zip)
-* Ports coming soon
+* [Pandora Port](http://repo.openpandora.org/?page=detail&app=layout_ptitseb)
 
 **Getting Started:**
 * Be sure to read the [[Manual|LayOut Manual]] to get started.
