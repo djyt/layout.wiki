@@ -25,6 +25,6 @@ The latest version is 0.11 (26th November 2013)
 
 ***
 
-[Blog] (http://reassembler.blogspot.com)
+[[Blog] (http://reassembler.blogspot.com)]
 [[Manual|LayOut Manual]] | [[FAQ|LayOut FAQ]] | 
 [License] (https://github.com/djyt/cannonball/blob/master/docs/license.txt) | 
