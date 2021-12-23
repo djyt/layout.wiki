@@ -1,4 +1,4 @@
-![Logo](http://www.massdestruction.co.uk/layout/images/layoutlogo.png)
+![Logo](https://github.com/djyt/layout/blob/master/manual/images/layoutlogo.png)
 
 **Main Chapters**  
 [[1. Getting Started|1.-Getting-Started]]  
