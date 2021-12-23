@@ -1,6 +1,6 @@
 ***
-![Screen1](http://massdestruction.co.uk/layout/screens/screenshot1.png)
-![Screen2](http://massdestruction.co.uk/layout/screens/screenshot2.png)
+![Screen1](https://github.com/djyt/layout/blob/master/manual/screens/screenshot1.png)
+![Screen2](https://github.com/djyt/layout/blob/master/manual/screens/screenshot2.png)
 ## LayOut: A Track Editor for OutRun 
 
 **Features:**
